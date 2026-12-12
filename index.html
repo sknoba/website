@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>THE SKNOBA — Building Technology. Creating Possibilities.</title>
+  <meta name="description" content="THE SKNOBA is a technology-driven open-source organization building modular, performant, and developer-friendly software solutions with clarity, creativity, and purpose.">
+  <meta name="keywords" content="THE SKNOBA, open source, developer tools, software engineering, web development, API development, automation, tsknoba">
+  <meta name="author" content="THE SKNOBA">
+  <meta name="theme-color" content="#05070b">
+
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tsknoba.com/">
+  <meta property="og:title" content="THE SKNOBA — Building Technology. Creating Possibilities.">
+  <meta property="og:description" content="A collaborative technology initiative dedicated to building innovative open-source solutions that empower developers and communities.">
+  <meta property="og:site_name" content="THE SKNOBA">
+  <meta property="og:image" content="https://tsknoba.com/assets/logo-icon-dark.png">
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="THE SKNOBA — Open-Source Technology Organization">
+  <meta name="twitter:description" content="Building modular, performant, developer-friendly open-source software with clarity, creativity, and purpose.">
+  <meta name="twitter:image" content="https://tsknoba.com/assets/logo-icon-dark.png">
+
+  <link rel="canonical" href="https://tsknoba.com/">
+
+  <!-- Favicons & App Icons -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.png">
+
+  <!-- Typography: Space Grotesk, Inter, and JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessible Skip Navigation -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       SECTION 1: NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="THE SKNOBA Home">
+        <img src="assets/logo-wordmark-light.png" alt="THE SKNOBA" width="1300" height="784" class="brand-wordmark brand-wordmark-light">
+        <img src="assets/logo-wordmark-dark.png" alt="THE SKNOBA" width="1300" height="784" class="brand-wordmark brand-wordmark-dark">
+      </a>
+
+      <!-- Desktop & Mobile Menu Links -->
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list" role="list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#expertise" class="nav-link">Expertise</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#github" class="nav-link">GitHub</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-mobile-actions">
+          <a href="https://github.com/the-sknoba/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+            <span>Explore GitHub</span>
+            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Controls: Theme Toggle, CTA, Hamburger -->
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme" aria-pressed="false" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="https://github.com/the-sknoba/" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">
+          <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>Explore GitHub</span>
+        </a>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         SECTION 2: HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <!-- Abstract Animated Technology Background -->
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="bg-grid"></div>
+        <div class="glow-orb glow-orb-blue"></div>
+        <div class="glow-orb glow-orb-violet"></div>
+        <div class="glow-orb glow-orb-cyan"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Hero Primary Content -->
+        <div class="hero-content">
+          <div class="eyebrow-badge reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open Source &bull; Innovation &bull; Engineering</span>
+          </div>
+
+          <h1 class="hero-title reveal" id="hero-title">
+            Building Technology.<br>
+            <span class="gradient-text">Creating Possibilities.</span>
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            We build innovative, open-source solutions that empower developers, simplify workflows, and shape the future of technology.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>Explore Our Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <a href="#about" class="btn btn-secondary btn-lg">
+              <span>Discover Our Mission</span>
+            </a>
+          </div>
+
+          <div class="hero-meta reveal">
+            <a href="https://github.com/the-sknoba/" target="_blank" rel="noopener noreferrer" class="hero-org-link">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span>github.com/the-sknoba</span>
+              <svg class="arrow-up-right" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <a href="https://tsknoba.com/" target="_blank" rel="noopener noreferrer" class="hero-org-link">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+              </svg>
+              <span>tsknoba.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Code-Inspired Architectural Visual -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="code-stage">
+            <!-- Floating Ambient Code Badges -->
+            <div class="floating-chip chip-top">
+              <span class="chip-dot chip-dot-cyan"></span>
+              <code>org: the-sknoba</code>
+            </div>
+
+            <div class="floating-chip chip-bottom">
+              <span class="chip-dot chip-dot-violet"></span>
+              <code>status: open-source</code>
+            </div>
+
+            <!-- Glassmorphic Code Window -->
+            <div class="code-window glass-panel">
+              <div class="code-window-bar">
+                <div class="window-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="window-title-group">
+                  <img src="assets/logo-mark.png" alt="" width="1300" height="784" class="window-brand-mark">
+                  <span class="window-title">sknoba.manifest.json</span>
+                </span>
+                <span class="window-badge">OPEN</span>
+              </div>
+
+              <pre class="code-block"><code><span class="tok-punct">{</span>
+  <span class="tok-key">"organization"</span><span class="tok-punct">:</span> <span class="tok-str">"THE SKNOBA"</span><span class="tok-punct">,</span>
+  <span class="tok-key">"mission"</span><span class="tok-punct">:</span> <span class="tok-str">"Empower developers &amp; communities"</span><span class="tok-punct">,</span>
+  <span class="tok-key">"principles"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span>
+    <span class="tok-str">"modular"</span><span class="tok-punct">,</span>
+    <span class="tok-str">"performant"</span><span class="tok-punct">,</span>
+    <span class="tok-str">"developer-friendly"</span><span class="tok-punct">,</span>
+    <span class="tok-str">"open-and-accessible"</span>
+  <span class="tok-punct">],</span>
+  <span class="tok-key">"github"</span><span class="tok-punct">:</span> <span class="tok-str">"https://github.com/the-sknoba/"</span><span class="tok-punct">,</span>
+  <span class="tok-key">"website"</span><span class="tok-punct">:</span> <span class="tok-str">"https://tsknoba.com/"</span>
+<span class="tok-punct">}</span></code></pre>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: ABOUT THE SKNOBA
+         ========================================================= -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-layout-split">
+          <div class="section-header-left reveal">
+            <span class="section-kicker">About The Organization</span>
+            <h2 class="section-title" id="about-heading">Technology With Purpose.</h2>
+            <p class="section-lead">
+              The Sknoba is a collaborative technology initiative dedicated to building innovative open-source solutions with clarity, creativity, and purpose.
+            </p>
+            <p class="section-body">
+              We focus on developing tools, libraries, and applications that make technology more accessible, efficient, and developer-friendly.
+            </p>
+          </div>
+
+          <div class="values-grid">
+            <article class="glass-card value-card reveal">
+              <div class="card-icon icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                </svg>
+              </div>
+              <h3 class="card-title">Modular Architecture</h3>
+              <p class="card-text">Building scalable and reusable software solutions.</p>
+            </article>
+
+            <article class="glass-card value-card reveal">
+              <div class="card-icon icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+                </svg>
+              </div>
+              <h3 class="card-title">Performance First</h3>
+              <p class="card-text">Creating efficient and optimized digital experiences.</p>
+            </article>
+
+            <article class="glass-card value-card reveal">
+              <div class="card-icon icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3 class="card-title">Developer Friendly</h3>
+              <p class="card-text">Improving developer productivity and experience.</p>
+            </article>
+
+            <article class="glass-card value-card reveal">
+              <div class="card-icon icon-emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M2 12h20"></path>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <h3 class="card-title">Open &amp; Accessible</h3>
+              <p class="card-text">Supporting collaboration and accessible technology.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: WHAT WE DO (EXPERTISE)
+         ========================================================= -->
+    <section class="section expertise-section" id="expertise" aria-labelledby="expertise-heading">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-kicker">Capabilities &amp; Focus</span>
+          <h2 class="section-title" id="expertise-heading">What We Build</h2>
+          <p class="section-lead">
+            From foundational developer tooling to modern web platforms, every initiative is engineered for reliability, speed, and clarity.
+          </p>
+        </div>
+
+        <div class="expertise-grid">
+          <article class="glass-card expertise-card span-2 reveal">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">Open-Source Tooling</h3>
+            <p class="card-text">Building useful tools and resources for developers.</p>
+          </article>
+
+          <article class="glass-card expertise-card span-2 reveal">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" y1="19" x2="20" y2="19"></line>
+              </svg>
+            </div>
+            <h3 class="card-title">Developer Experience</h3>
+            <p class="card-text">Enhancing workflows and simplifying development processes.</p>
+          </article>
+
+          <article class="glass-card expertise-card span-2 reveal">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon icon-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <path d="M8 21h8"></path>
+                <path d="M12 17v4"></path>
+                <path d="M7 8h.01M10 8h.01"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">Web &amp; API Development</h3>
+            <p class="card-text">Creating modern web applications and reliable APIs.</p>
+          </article>
+
+          <article class="glass-card expertise-card span-3 reveal">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon icon-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3"></circle>
+                <circle cx="18" cy="18" r="3"></circle>
+                <path d="M8.59 7.41 15.42 16.59"></path>
+                <circle cx="18" cy="6" r="3"></circle>
+                <path d="M15.41 7.41 8.59 16.59"></path>
+                <circle cx="6" cy="18" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="card-title">Automation &amp; Workflows</h3>
+            <p class="card-text">Optimizing repetitive tasks through intelligent automation.</p>
+          </article>
+
+          <article class="glass-card expertise-card span-3 reveal">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-icon icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6"></path>
+                <path d="M10 3v6l-5 8.5A2 2 0 0 0 6.7 20.5h10.6a2 2 0 0 0 1.7-3L14 9V3"></path>
+                <path d="M8.5 14h7"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">Research &amp; Innovation</h3>
+            <p class="card-text">Exploring emerging technologies and experimental projects.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: FEATURED PROJECTS (DYNAMIC GITHUB API)
+         ========================================================= -->
+    <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="projects-header reveal">
+          <div>
+            <span class="section-kicker">Open-Source Repositories</span>
+            <h2 class="section-title" id="projects-heading">Projects &amp; Experiments</h2>
+            <p class="section-lead">
+              Live public repositories synced directly from the <a href="https://github.com/the-sknoba/" target="_blank" rel="noopener noreferrer" class="inline-link">@the-sknoba</a> GitHub organization.
+            </p>
+          </div>
+
+          <div class="projects-actions">
+            <a href="https://github.com/orgs/the-sknoba/repositories" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>View All Repositories</span>
+              <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Verified GitHub Statistics Bar (Populated dynamically from verified GitHub API data only) -->
+        <div class="github-stats-bar glass-panel reveal" id="github-stats-bar" aria-live="polite" hidden>
+          <div class="stat-item">
+            <span class="stat-label">Public Repositories</span>
+            <span class="stat-value" id="stat-repos">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Total Stars</span>
+            <span class="stat-value" id="stat-stars">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Total Forks</span>
+            <span class="stat-value" id="stat-forks">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">API Source</span>
+            <span class="stat-badge" id="stat-source">GitHub REST API</span>
+          </div>
+        </div>
+
+        <!-- API Status / Fallback Banner -->
+        <div class="projects-status" id="projects-status" role="status" aria-live="polite" hidden></div>
+
+        <!-- Dynamic Projects Grid -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- Initial Loading Skeletons (Replaced by script.js) -->
+          <div class="project-skeleton glass-card" aria-hidden="true">
+            <div class="skeleton-line skeleton-badge"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-text"></div>
+            <div class="skeleton-line skeleton-text short"></div>
+            <div class="skeleton-footer">
+              <div class="skeleton-line skeleton-chip"></div>
+              <div class="skeleton-line skeleton-chip"></div>
+            </div>
+          </div>
+          <div class="project-skeleton glass-card" aria-hidden="true">
+            <div class="skeleton-line skeleton-badge"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-text"></div>
+            <div class="skeleton-line skeleton-text short"></div>
+            <div class="skeleton-footer">
+              <div class="skeleton-line skeleton-chip"></div>
+              <div class="skeleton-line skeleton-chip"></div>
+            </div>
+          </div>
+          <div class="project-skeleton glass-card" aria-hidden="true">
+            <div class="skeleton-line skeleton-badge"></div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-text"></div>
+            <div class="skeleton-line skeleton-text short"></div>
+            <div class="skeleton-footer">
+              <div class="skeleton-line skeleton-chip"></div>
+              <div class="skeleton-line skeleton-chip"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: GITHUB & OPEN SOURCE
+         ========================================================= -->
+    <section class="section github-section" id="github" aria-labelledby="github-heading">
+      <div class="container">
+        <div class="github-showcase glass-panel reveal">
+          <div class="github-glow" aria-hidden="true"></div>
+
+          <div class="github-content">
+            <span class="section-kicker">Open-Source Ecosystem</span>
+            <h2 class="section-title" id="github-heading">Built in the Open. Powered by Collaboration.</h2>
+            <p class="section-lead">
+              We believe meaningful technology grows through collaboration. Explore our repositories, discover our work, and become part of the journey.
+            </p>
+
+            <div class="github-ctas">
+              <a href="https://github.com/orgs/the-sknoba/repositories" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>Explore Repositories</span>
+                <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+
+              <a href="https://github.com/the-sknoba/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="18" cy="18" r="3"></circle>
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                  <line x1="6" y1="9" x2="6" y2="21"></line>
+                </svg>
+                <span>Contribute to Open Source</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- GitHub-Themed Visual Element -->
+          <div class="github-visual" aria-hidden="true">
+            <div class="git-card">
+              <div class="git-card-header">
+                <div class="git-org-id">
+                  <span class="git-avatar">
+                    <img src="assets/logo-icon-dark.png" alt="" width="42" height="42" class="git-avatar-img">
+                  </span>
+                  <div>
+                    <div class="git-org-name">the-sknoba</div>
+                    <div class="git-org-url">github.com/the-sknoba</div>
+                  </div>
+                </div>
+                <span class="git-pill">Public Org</span>
+              </div>
+
+              <div class="git-workflow-list">
+                <div class="git-workflow-row">
+                  <span class="git-step-icon git-step-blue">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="3"></circle>
+                      <line x1="3" y1="12" x2="9" y2="12"></line>
+                      <line x1="15" y1="12" x2="21" y2="12"></line>
+                    </svg>
+                  </span>
+                  <span class="git-step-label">Modular &amp; readable codebases</span>
+                </div>
+                <div class="git-workflow-row">
+                  <span class="git-step-icon git-step-violet">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="18" cy="18" r="3"></circle>
+                      <circle cx="6" cy="6" r="3"></circle>
+                      <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                      <line x1="6" y1="9" x2="6" y2="21"></line>
+                    </svg>
+                  </span>
+                  <span class="git-step-label">Open issues &amp; pull requests</span>
+                </div>
+                <div class="git-workflow-row">
+                  <span class="git-step-icon git-step-cyan">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M20 6 9 17l-5-5"></path>
+                    </svg>
+                  </span>
+                  <span class="git-step-label">Community-first engineering</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: OUR PHILOSOPHY
+         ========================================================= -->
+    <section class="section philosophy-section" id="philosophy" aria-labelledby="philosophy-heading">
+      <div class="container">
+        <div class="philosophy-wrapper reveal">
+          <span class="section-kicker">Our Philosophy</span>
+          <h2 class="philosophy-statement" id="philosophy-heading">
+            <span class="philosophy-line reveal-line">Create with Purpose.</span>
+            <span class="philosophy-line reveal-line">Build with Passion.</span>
+            <span class="philosophy-line gradient-text reveal-line">Innovate Without Limits.</span>
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: CONTACT SECTION
+         ========================================================= -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card glass-panel reveal">
+          <div class="contact-intro">
+            <span class="section-kicker">Get In Touch</span>
+            <h2 class="section-title" id="contact-heading">Let&apos;s Build Something Impactful.</h2>
+            <p class="section-lead">
+              Have an idea, collaboration opportunity, or suggestion? We&apos;d love to hear from you.
+            </p>
+
+            <div class="contact-cta-group">
+              <a href="mailto:contact@tsknoba.com" class="btn btn-primary btn-lg">
+                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Email Us</span>
+              </a>
+
+              <a href="https://github.com/the-sknoba/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+                <span>GitHub Organization</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-channels">
+            <div class="channel-item">
+              <div class="channel-icon icon-blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="channel-details">
+                <span class="channel-label">Email</span>
+                <a href="mailto:contact@tsknoba.com" class="channel-value">contact@tsknoba.com</a>
+              </div>
+              <button type="button" class="copy-btn" id="copy-email-btn" data-copy="contact@tsknoba.com" aria-label="Copy email address contact@tsknoba.com">
+                <span class="copy-label">Copy</span>
+              </button>
+            </div>
+
+            <div class="channel-item">
+              <div class="channel-icon icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                  <path d="M2 12h20"></path>
+                </svg>
+              </div>
+              <div class="channel-details">
+                <span class="channel-label">Website</span>
+                <a href="https://tsknoba.com/" target="_blank" rel="noopener noreferrer" class="channel-value">https://tsknoba.com/</a>
+              </div>
+            </div>
+
+            <div class="channel-item">
+              <div class="channel-icon icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </div>
+              <div class="channel-details">
+                <span class="channel-label">GitHub</span>
+                <a href="https://github.com/the-sknoba/" target="_blank" rel="noopener noreferrer" class="channel-value">https://github.com/the-sknoba/</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 9: FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand footer-logo-link" aria-label="THE SKNOBA Back to top">
+            <img src="assets/logo-wordmark-light.png" alt="THE SKNOBA" width="1300" height="784" class="brand-wordmark brand-wordmark-footer brand-wordmark-light">
+            <img src="assets/logo-wordmark-dark.png" alt="THE SKNOBA" width="1300" height="784" class="brand-wordmark brand-wordmark-footer brand-wordmark-dark">
+          </a>
+          <p class="footer-description">
+            A technology-driven organization building innovative, open-source solutions with clarity, creativity, and purpose.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#github">GitHub</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="https://github.com/the-sknoba/" target="_blank" rel="noopener noreferrer">GitHub Organization</a></li>
+            <li><a href="https://tsknoba.com/" target="_blank" rel="noopener noreferrer">Official Website</a></li>
+            <li><a href="mailto:contact@tsknoba.com">contact@tsknoba.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="current-year">2026</span> THE SKNOBA. All rights reserved.
+        </p>
+        <p class="footer-tagline">Creating with purpose.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
